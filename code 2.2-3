@@ -1,0 +1,29 @@
+#näide 1
+ss = float(5 // 3)
+print(ss)
+question = int(input("sisesta vanus"))
+if age >= 17:
+    text = "sa oled täiskavane"
+  else:
+  text = "sa oled liiga noor"
+  
+  print(text)
+  
+  #näide 2
+  
+  ask = int(input("sisesta number"))
+  
+  if ask % 2:
+print("odd")
+      else:
+print("even")
+#Näide 3
+ask1 = int(input("sisesta number"))
+ask2 = int(input("sisesta teine arv"))
+ask3 = int(input("sisesta kolmas arv"))
+
+if ask1 > ask2 and ask1 > ask2:
+    print(ask1, "is higher than other numbers")
+    
+    
+           
